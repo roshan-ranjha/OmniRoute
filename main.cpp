@@ -41,7 +41,11 @@ bool humanVerification()
         if(answer == (num1 + num2))
         {
             B_setColor(10);
+<<<<<<< HEAD
             cout << "\nVerification successful! Welcome to OmniRoute!\n";
+=======
+            cout << "\nVerification Successful Welcome in QTN!\n";
+>>>>>>> 228e63858661fd07853861f18447f70b7a779133
             B_setColor(7);
 
             return true;
@@ -80,7 +84,11 @@ int main()
         B_setColor(11);
 
         cout << "\n============================================================\n";
+<<<<<<< HEAD
         cout << "######################## OMNIROUTE ##########################\n";
+=======
+        cout << "################## QUANTUM TRANSIT NETWORK #################\n";
+>>>>>>> 228e63858661fd07853861f18447f70b7a779133
         cout << "============================================================\n";
 
         B_setColor(7);
